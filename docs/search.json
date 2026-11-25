@@ -165,7 +165,7 @@
     "href": "teaching_ats.html",
     "title": "Advanced Time Series",
     "section": "",
-    "text": "Slides\n[Content will be added soon]\n\n\nLabs\n[Content will be added soon]\n\n\nLive Feedback\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week\nLecture\nSlides\nLab\nLesson notes\n\n\n\n\n1\nPredicting with uncertainty\npdf\n\n\n\n\n\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "teaching_aml.html",
@@ -214,7 +214,7 @@
     "href": "teaching_trd.html",
     "title": "Dimensionality reduction techniques",
     "section": "",
-    "text": "Slides\n\nIntroduction - Linear algebra [revisited] pdf\nPrincipal components analysis (PCA) pdf\nMDS, Isomap, t-SNE pdf\nIntro to learning representations pdf\n\n\n\nTD\n\nTD 1 - intro to PCA pdf\nTD 2 - PCA and SVD pdf\nTD 3 - MDS, Isomap, t-SNE pdf\n\n\n\nTP\n\nTP 1 – Python basics: mutability pitfalls view notebook | download notebook\nTP 2 – Scientific computing with Python and NumPy view notebook | download notebook\nTP 3 – Linear algebra and PCA with numpy view notebook | download notebook\nTP 4 – MDS, Isomap, t-SNE view notebook | download notebook\n\n\n\nLive feedback\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week\nLecture\nSlides\nLab\nLesson notes\n\n\n\n\n1\nAlgèbre linéaire revisitée\npdf\n\n\n\n\n\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "media/teaching/SB/tp7_churn.html",
@@ -761,5 +761,19 @@
     "title": "Multivariate Statistics",
     "section": "Are you ready for the exam?",
     "text": "Are you ready for the exam?\nOne short quiz per topic, in English or French. Check each answer as you go, or get your score at the end. Answers are recorded anonymously (no name, no email), to see which questions are the hardest.\n\nGaussians and mixtures · 17 questions\nOLS and testing · 13 questions\nRegularized linear models · 20 questions\nPreprocessing, leakage, cross-validation · 20 questions\nClassifiers, softmax, metrics · 20 questions\nTrees, forests, boosting · 20 questions\n\n\n\nLive Feedback\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+  },
+  {
+    "objectID": "teaching_trd.html#lectures",
+    "href": "teaching_trd.html#lectures",
+    "title": "Dimensionality reduction techniques",
+    "section": "",
+    "text": "Week\nLecture\nSlides\nLab\nLesson notes\n\n\n\n\n1\nAlgèbre linéaire revisitée\npdf\n\n\n\n\n\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+  },
+  {
+    "objectID": "teaching_ats.html#lectures",
+    "href": "teaching_ats.html#lectures",
+    "title": "Advanced Time Series",
+    "section": "",
+    "text": "Week\nLecture\nSlides\nLab\nLesson notes\n\n\n\n\n1\nPredicting with uncertainty\npdf\n\n\n\n\n\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   }
 ]

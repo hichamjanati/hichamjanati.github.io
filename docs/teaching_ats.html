@@ -120,9 +120,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#slides" id="toc-slides" class="nav-link active" data-scroll-target="#slides">Slides</a></li>
-  <li><a href="#labs" id="toc-labs" class="nav-link" data-scroll-target="#labs">Labs</a></li>
+  <li><a href="#lectures" id="toc-lectures" class="nav-link active" data-scroll-target="#lectures">Lectures</a>
+  <ul class="collapse">
   <li><a href="#live-feedback" id="toc-live-feedback" class="nav-link" data-scroll-target="#live-feedback">Live Feedback</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -148,19 +149,47 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="slides" class="level3">
-<h3 class="anchored" data-anchor-id="slides">Slides</h3>
-<p>[Content will be added soon]</p>
-</section>
-<section id="labs" class="level3">
-<h3 class="anchored" data-anchor-id="labs">Labs</h3>
-<p>[Content will be added soon]</p>
-</section>
+<!-- BEGIN make pages: generated from media/ on every deck or notes export; edit pages.json, not this block -->
+<section id="lectures" class="level2">
+<h2 class="anchored" data-anchor-id="lectures">Lectures</h2>
+<style>
+.lecture-table { font-size: 0.95rem; }
+.lecture-table thead th { border-bottom: 2px solid currentColor; white-space: nowrap; }
+.lecture-table td { vertical-align: middle; }
+.lecture-table td.lt-week { text-align: center; font-weight: 700; font-size: 1.1rem; }
+.lecture-table tr.lt-part td { font-weight: 700; letter-spacing: 0.02em;
+  background: rgba(127, 127, 127, 0.12); border-top: 2px solid rgba(127, 127, 127, 0.4); }
+.lecture-table .lt-soon { opacity: 0.55; font-style: italic; }
+.lecture-table tr.lt-extra td { font-style: italic; }
+</style>
+
+<table class="table table-hover lecture-table caption-top" data-quarto-postprocess="true">
+<thead>
+<tr class="header">
+<th data-quarto-table-cell-role="th">Week</th>
+<th data-quarto-table-cell-role="th">Lecture</th>
+<th data-quarto-table-cell-role="th">Slides</th>
+<th data-quarto-table-cell-role="th">Lab</th>
+<th data-quarto-table-cell-role="th">Lesson notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="lt-week">1</td>
+<td>Predicting with uncertainty</td>
+<td><a href="media/teaching/ATS/slides_uncertainty.pdf">pdf</a></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<!-- END make pages -->
 <section id="live-feedback" class="level3">
 <h3 class="anchored" data-anchor-id="live-feedback">Live Feedback</h3>
 <p>If you’re taking this course right now and you’d like to send a message anonymously you can do so here: <a href="https://forms.gle/kPyLyaiyys7DEq2w5">google form</a>.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
