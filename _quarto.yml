@@ -12,6 +12,10 @@ website:
         text: Research
       - href: teaching.qmd
         text: Teaching
+      - text: Tutorials
+        menu:
+          - href: tutorial_python.qmd
+            text: Python and VS Code setup
       - href: contact.qmd
         text: Contact / Feedback
   page-footer:

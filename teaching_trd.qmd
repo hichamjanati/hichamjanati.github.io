@@ -20,7 +20,7 @@ title: "Dimensionality reduction techniques"
 <table class="table table-hover lecture-table">
 <thead><tr><th>Week</th><th>Lecture</th><th>Slides</th><th>Lab</th><th>Lesson notes</th></tr></thead>
 <tbody>
-<tr><td class="lt-week" rowspan="1">1</td><td>Algèbre linéaire revisitée</td><td><a href="media/teaching/TRD/slides_algebre.pdf">pdf</a></td><td></td><td></td></tr>
+<tr><td class="lt-week" rowspan="1">1</td><td>Algèbre linéaire revisitée</td><td><a href="media/teaching/TRD/slides_algebre.pdf">pdf</a></td><td>Lab 0: <a href="media/teaching/TRD/lab0_scientific_computing.html">view</a> · <a href="https://hichamjanati.github.io/media/teaching/TRD/lab0_scientific_computing.ipynb" download="lab0_scientific_computing.ipynb">download</a></td><td></td></tr>
 </tbody>
 </table>
 ```
