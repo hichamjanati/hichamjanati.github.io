@@ -149,8 +149,8 @@ from the `DR` folder.
 ## Step 6. Open and run Lab 0
 
 1. Download
-   [lab0_scientific_computing.ipynb](media/teaching/TRD/lab0_scientific_computing.ipynb){download="lab0_scientific_computing.ipynb"}
-   and move it into your `DR` folder. It appears in the file list on the
+ <a href="https://hichamjanati.github.io/media/teaching/TRD/lab0_scientific_computing.ipynb" download="lab0_scientific_computing.ipynb">lab0_scientific_computing.ipynb</a>
+   and move the file `lab0_scientific_computing.ipynb` into your `DR` folder. It appears in the file list on the
    left of VS Code.
 2. Open `lab0_scientific_computing.ipynb`.
 3. Click **Select Kernel** at the top right of the notebook, then **Python
