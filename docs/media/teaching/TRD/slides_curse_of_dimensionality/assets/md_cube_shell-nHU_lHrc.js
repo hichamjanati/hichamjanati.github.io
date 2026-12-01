@@ -1,0 +1,1 @@
+var e=``+new URL(`md_cube_shell-DDkOa9-y.png`,import.meta.url).href;export{e as t};

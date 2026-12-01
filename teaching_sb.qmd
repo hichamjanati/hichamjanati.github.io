@@ -4,9 +4,9 @@ title: "Statistiques Bayésiennes"
 
 ### Slides
 
-- Chapter 1: *Bayesian thinking and bayesian models* | [pdf](media/teaching/SB/SB-ch1.pdf) | [browser](media/teaching/SB/SB-ch1/index.html)
-- Chapter 2: *Markov-Chain Monte-Carlo algorithms* | [pdf](media/teaching/SB/SB-ch2.pdf) | [browser](media/teaching/SB/SB-ch2/index.html)
-- Chapter 3: *Hierarchical models and Bayesian machine learning* | [pdf](media/teaching/SB/SB-ch3.pdf) | [browser](media/teaching/SB/SB-ch3/index.html)
+- Chapter 1: *Bayesian thinking and bayesian models* | [pdf](media/teaching/SB/SB-ch1.pdf)
+- Chapter 2: *Markov-Chain Monte-Carlo algorithms* | [pdf](media/teaching/SB/SB-ch2.pdf)
+- Chapter 3: *Hierarchical models and Bayesian machine learning* | [pdf](media/teaching/SB/SB-ch3.pdf)
 
 ### TD/TP
 

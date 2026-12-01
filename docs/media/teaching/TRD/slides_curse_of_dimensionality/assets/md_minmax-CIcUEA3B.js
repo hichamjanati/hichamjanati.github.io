@@ -1,0 +1,1 @@
+var e=``+new URL(`md_minmax-DJV5621C.png`,import.meta.url).href;export{e as t};

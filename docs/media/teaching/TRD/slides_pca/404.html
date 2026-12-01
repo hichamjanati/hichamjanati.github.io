@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analyse en composantes principales (PCA) - Slidev</title>
+<link rel="preload" as="image" href="./assets/cmd_two-CjytOzYl.png">
+<link rel="preload" as="image" href="./assets/cmd_map-ChW4Ii0g.png">
+<link rel="preload" as="image" href="./assets/cmd_hist-CbSkDWEj.png">
+<link rel="preload" as="image" href="./assets/acp_quad_pos-BG6BX2mD.png">
+<link rel="preload" as="image" href="./assets/acp_quad_neg-ONBbOzej.png">
+<link rel="preload" as="image" href="./assets/acp_quad_null-DtBS-3bs.png">
+<link rel="preload" as="image" href="./assets/acp_rho_first-1TtZj6OC.png">
+<link rel="preload" as="image" href="./assets/acp_dep_quad-COD32a_L.png">
+<link rel="preload" as="image" href="./assets/acp_dep_sin-fAO0UGqe.png">
+<link rel="preload" as="image" href="./assets/cmd_pair_1-BD3RJsU8.png">
+<link rel="preload" as="image" href="./assets/cmd_pair_2-CZagdEcu.png">
+<link rel="preload" as="image" href="./assets/cmd_pair_3-CQTzCS77.png">
+<link rel="preload" as="image" href="./assets/cmd_pair_4-CNDPk5Rk.png">
+<link rel="preload" as="image" href="./assets/cmd_pair_5-CFRYQZ5S.png">
+<link rel="preload" as="image" href="./assets/cmd_pair_6-BqR01-QJ.png">
+<link rel="preload" as="image" href="./assets/acp_center_first-DNT9UA9p.png">
+<link rel="preload" as="image" href="./assets/acp_raw_line-C3vp9nwx.png">
+<link rel="preload" as="image" href="./assets/acp_raw_oblique-D69yeaqF.png">
+<link rel="preload" as="image" href="./assets/acp_proj_3-e6lEeuiV.png">
+<link rel="preload" as="image" href="./assets/acp_pythagore-D_oi3_Pl.png">
+<link rel="preload" as="image" href="./assets/acp_rotline_first-JasfZjJ2.png">
+<link rel="preload" as="image" href="./assets/acp_rotate_first-Cr6s1LXu.png">
+<link rel="preload" as="image" href="./assets/cmd_map_axes-BbmieMbg.png">
+<link rel="preload" as="image" href="./assets/cmd_map_groups-CrSsZznM.png">
+<link rel="preload" as="image" href="./assets/cmd_corr_1-CUH7657a.png">
+<link rel="preload" as="image" href="./assets/cmd_map_ax1-AOIOgq4c.png">
+<link rel="preload" as="image" href="./assets/cmd_corr_2-BwiJdenk.png">
+<link rel="preload" as="image" href="./assets/cmd_map_ax2-P5AJ8HA4.png">
+<link rel="preload" as="image" href="./assets/cmd_map_ax12-C5N9NNfX.png">
+<link rel="preload" as="image" href="./assets/cmd_map_ax12_groups-Csax1QGD.png">
+<link rel="preload" as="image" href="./assets/cmd_map_it-BSsfizwq.png">
+<link rel="preload" as="image" href="./assets/cmd_map_ma-CyeXFOb-.png">
+<link rel="preload" as="image" href="./assets/cmd_map_as-CLPXOogL.png">
+<link rel="preload" as="image" href="./assets/cmd_scree-pPGk0ust.png">
+<link rel="preload" as="image" href="./assets/acp_scree_slope-nNVyhrAx.png">
+<link rel="preload" as="image" href="./assets/cmd_cumvar-tKNg1_ia.png">
+<link rel="preload" as="image" href="./assets/md_knn_d_1-D8-JUJvE.png">
+<link rel="preload" as="image" href="./assets/md_knn_d_2-BlvzxrDP.png">
+<link rel="preload" as="image" href="./assets/md_knn_d_3-B_MZOuW6.png">
+<link rel="preload" as="image" href="./assets/md_knn_k_1-BUQ6jn2Q.png">
+<link rel="preload" as="image" href="./assets/md_knn_k_2-CaPRI6NG.png">
+<link rel="preload" as="image" href="./assets/md_knn_k_3-Dk2bNBdD.png">
+<link rel="preload" as="image" href="./assets/md_knn_k_4-PlG9cliJ.png">
+<link rel="preload" as="image" href="./assets/md_knn_k_5-D0MDfqlH.png">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="52.19.0">
+<meta name="description" content="&quot;INSEA · Techniques de réduction de dimension (DR)\nAnalyse en composantes principales (PCA) : l&#039;arc du Keynote resources/slides_pca.pdf,\nsur les données « commandes » d&#039;une application de livraison (textbook/_shared/commandes.py)\n&quot;">
+<meta property="og:title" content="Analyse en composantes principales (PCA) - Slidev">
+<meta property="og:description" content="&quot;INSEA · Techniques de réduction de dimension (DR)\nAnalyse en composantes principales (PCA) : l&#039;arc du Keynote resources/slides_pca.pdf,\nsur les données « commandes » d&#039;une application de livraison (textbook/_shared/commandes.py)\n&quot;">  <script type="module" crossorigin src="./assets/index-BLKwDwQM.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/shiki-DqoSft9_.js">
+  <link rel="modulepreload" crossorigin href="./assets/dist-C3A30E82.js">
+  <link rel="modulepreload" crossorigin href="./assets/_plugin-vue_export-helper-BDNMzG2s.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/vue-BLLRwIG7.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/useClicks-CRquwRMJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/utils--rtbR652.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/context-BGzdZWeJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/useNav-BVYqTYnQ.js">
+  <link rel="modulepreload" crossorigin href="./assets/syncState-De7uEXLm.js">
+  <link rel="stylesheet" crossorigin href="./assets/modules/shiki-BrmBd2_v.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-D2uSIB_y.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>
