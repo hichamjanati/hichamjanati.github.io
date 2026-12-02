@@ -164,36 +164,29 @@ ul.task-list li input[type="checkbox"] {
 <section id="lectures" class="level2">
 <h2 class="anchored" data-anchor-id="lectures">Lectures</h2>
 <style>
-.lecture-table { font-size: 0.95rem; }
-.lecture-table thead th { border-bottom: 2px solid currentColor; white-space: nowrap; }
-.lecture-table td { vertical-align: middle; }
-.lecture-table td.lt-week { text-align: center; font-weight: 700; font-size: 1.1rem; }
-.lecture-table tr.lt-part td { font-weight: 700; letter-spacing: 0.02em;
-  background: rgba(127, 127, 127, 0.12); border-top: 2px solid rgba(127, 127, 127, 0.4); }
-.lecture-table .lt-soon { opacity: 0.55; font-style: italic; }
-.lecture-table tr.lt-extra td { font-style: italic; }
+.wk-card { border: 1px solid rgba(127, 127, 127, 0.3); border-radius: 10px;
+  padding: 0.75rem 1.1rem 0.8rem; margin: 0 0 1rem; }
+.wk-head { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; opacity: 0.65; margin-bottom: 0.35rem; }
+.wk-lec { display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: 0.2rem 1.5rem; padding: 0.3rem 0;
+  border-bottom: 1px dashed rgba(127, 127, 127, 0.25); }
+.wk-title { font-weight: 600; font-size: 1.05rem; }
+.wk-res { display: flex; flex-wrap: wrap; gap: 0.35rem 1.8rem; margin-top: 0.6rem; }
+.wk-item, .wk-links { display: inline-flex; align-items: center; }
+.wk-ico { display: inline-flex; align-items: center; justify-content: center;
+  width: 1.75rem; height: 1.75rem; border-radius: 50%; margin-right: 0.5rem;
+  color: #ffffff; font-size: 0.95rem; flex: none; }
+.wk-ico-slides { background: #1f6fb2; }
+.wk-ico-td { background: #c92a1a; }
+.wk-ico-lab { background: #0e7a72; }
+.wk-ico-quiz { background: #b5106d; }
+.wk-extra { font-style: italic; }
+.wk-part { font-weight: 700; margin: 1.4rem 0 0.6rem; opacity: 0.8; }
+.wk-card .lt-soon { opacity: 0.55; font-style: italic; }
 </style>
-
-<table class="table table-hover lecture-table caption-top" data-quarto-postprocess="true">
-<thead>
-<tr class="header">
-<th data-quarto-table-cell-role="th">Week</th>
-<th data-quarto-table-cell-role="th">Lecture</th>
-<th data-quarto-table-cell-role="th">Slides</th>
-<th data-quarto-table-cell-role="th">Lab</th>
-<th data-quarto-table-cell-role="th">Lesson notes</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td class="lt-week">1</td>
-<td>Predicting with uncertainty</td>
-<td><a href="media/teaching/ATS/slides_uncertainty.pdf">pdf</a></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+<div class="wk-card"><div class="wk-head">Week 1</div><div class="wk-lec"><span class="wk-title">Predicting with uncertainty</span><span class="wk-links"><span class="wk-ico wk-ico-slides" title="Slides"><i class="bi bi-easel2-fill"></i></span><span>Slides: <a href="media/teaching/ATS/slides_uncertainty.pdf">pdf</a> · <a href="media/teaching/ATS/slides_uncertainty/index.html" target="_blank">html</a></span></span></div></div>
+<div class="wk-card"><div class="wk-head">Week 2</div><div class="wk-lec"><span class="wk-title">Introduction and linear models recap</span><span class="wk-links"><span class="wk-ico wk-ico-slides" title="Slides"><i class="bi bi-easel2-fill"></i></span><span>Slides: <a href="media/teaching/ATS/slides_intro_ats.pdf">pdf</a> · <a href="media/teaching/ATS/slides_intro_ats/index.html" target="_blank">html</a></span></span></div></div>
 <!-- END make pages -->
 <section id="live-feedback" class="level3">
 <h3 class="anchored" data-anchor-id="live-feedback">Live Feedback</h3>
