@@ -1,0 +1,1 @@
+var e=``+new URL(`pr_s1_misspec_mt_clean-CGIwy5Ya.png`,import.meta.url).href;export{e as t};
