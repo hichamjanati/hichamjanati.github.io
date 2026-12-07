@@ -1,0 +1,1 @@
+var e=``+new URL(`br_many-BvR82FwP.png`,import.meta.url).href;export{e as t};

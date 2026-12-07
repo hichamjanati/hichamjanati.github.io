@@ -2,12 +2,38 @@
 title: "Learning with large data"
 ---
 
-### Slides
-[Content will be added soon]
+<!-- BEGIN make pages: generated from media/ on every deck or notes export; edit pages.json, not this block -->
 
+## Lectures
 
-### Labs
-[Content will be added soon]
+```{=html}
+<style>
+.wk-card { border: 1px solid rgba(127, 127, 127, 0.3); border-radius: 10px;
+  padding: 0.75rem 1.1rem 0.8rem; margin: 0 0 1rem; }
+.wk-head { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; opacity: 0.65; margin-bottom: 0.35rem; }
+.wk-lec { display: flex; justify-content: space-between; align-items: baseline;
+  flex-wrap: wrap; gap: 0.2rem 1.5rem; padding: 0.3rem 0;
+  border-bottom: 1px dashed rgba(127, 127, 127, 0.25); }
+.wk-title { font-weight: 600; font-size: 1.05rem; }
+.wk-res { display: flex; flex-wrap: wrap; gap: 0.35rem 1.8rem; margin-top: 0.6rem; }
+.wk-item, .wk-links { display: inline-flex; align-items: center; }
+.wk-ico { display: inline-flex; align-items: center; justify-content: center;
+  width: 1.75rem; height: 1.75rem; border-radius: 50%; margin-right: 0.5rem;
+  color: #ffffff; font-size: 0.95rem; flex: none; }
+.wk-ico-slides { background: #1f6fb2; }
+.wk-ico-td { background: #c92a1a; }
+.wk-ico-lab { background: #0e7a72; }
+.wk-ico-quiz { background: #b5106d; }
+.wk-extra { font-style: italic; }
+.wk-part { font-weight: 700; margin: 1.4rem 0 0.6rem; opacity: 0.8; }
+.wk-card .lt-soon { opacity: 0.55; font-style: italic; }
+</style>
+<div class="wk-card"><div class="wk-head">Week 1</div><div class="wk-lec"><span class="wk-title">Decision trees and random forests</span><span class="wk-links"><span class="wk-ico wk-ico-slides" title="Slides"><i class="bi bi-easel2-fill"></i></span><span>Slides: <a href="media/teaching/AML/slides_trees.pdf">pdf</a> · <a href="media/teaching/AML/slides_trees/index.html" target="_blank">html</a></span></span></div><div class="wk-lec"><span class="wk-title">GBDTs: Gradient-boosted decision trees</span><span class="wk-links"><span class="wk-ico wk-ico-slides" title="Slides"><i class="bi bi-easel2-fill"></i></span><span>Slides: <a href="media/teaching/AML/slides_boosting.pdf">pdf</a> · <a href="media/teaching/AML/slides_boosting/index.html" target="_blank">html</a></span></span></div></div>
+<div class="wk-card"><div class="wk-head">Week 2</div><div class="wk-lec"><span class="wk-title">Uncertainty in ML: Bayesian modeling and conformalized quantile prediction</span><span class="wk-links"><span class="wk-ico wk-ico-slides" title="Slides"><i class="bi bi-easel2-fill"></i></span><span>Slides: <a href="media/teaching/AML/slides_uqml.pdf">pdf</a> · <a href="media/teaching/AML/slides_uqml/index.html" target="_blank">html</a></span></span></div></div>
+```
+
+<!-- END make pages -->
 
 
 

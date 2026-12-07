@@ -1,0 +1,1 @@
+var e=``+new URL(`tree_regions-BdnxzkoW.png`,import.meta.url).href;export{e as t};

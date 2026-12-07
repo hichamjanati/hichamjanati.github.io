@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trees and random forests - Slidev</title>
+<link rel="preload" as="image" href="./assets/mo_scatter-CJrYeh3R.png">
+<link rel="preload" as="image" href="./assets/mo_line-TW3U_7kx.png">
+<link rel="preload" as="image" href="./assets/mo_thresh-BFHDy2Uf.png">
+<link rel="preload" as="image" href="./assets/tg_seq_00-B_a3aoSv.png">
+<link rel="preload" as="image" href="./assets/tg_seq_01-B4RRiB-B.png">
+<link rel="preload" as="image" href="./assets/tg_seq_02-eBfa5H7l.png">
+<link rel="preload" as="image" href="./assets/tg_seq_03-C6Ah642X.png">
+<link rel="preload" as="image" href="./assets/tg_seq_04-gGkBUvGG.png">
+<link rel="preload" as="image" href="./assets/tg_seq_05-D79ChE3t.png">
+<link rel="preload" as="image" href="./assets/tg_seq_06-uvTlNMj0.png">
+<link rel="preload" as="image" href="./assets/tg_seq_07-BaxmpFfV.png">
+<link rel="preload" as="image" href="./assets/tg_seq_08-CUsu3n9N.png">
+<link rel="preload" as="image" href="./assets/tg_seq_09-CRL95V2L.png">
+<link rel="preload" as="image" href="./assets/tg_seq_10-D5aPNFI0.png">
+<link rel="preload" as="image" href="./assets/tg_seq_11-BTw9hfej.png">
+<link rel="preload" as="image" href="./assets/tg_seq_12-BS5E7zjr.png">
+<link rel="preload" as="image" href="./assets/tg_seq_13-Qfoh-NEf.png">
+<link rel="preload" as="image" href="./assets/tg_seq_14-DVTUGYHt.png">
+<link rel="preload" as="image" href="./assets/tg_seq_15-Bf47HM6R.png">
+<link rel="preload" as="image" href="./assets/tree_regions-BdnxzkoW.png">
+<link rel="preload" as="image" href="./assets/partition_regions-Bn_qA1a_.png">
+<link rel="preload" as="image" href="./assets/cart_d2_regions-D6zNxQ3F.png">
+<link rel="preload" as="image" href="./assets/st_data-qOQJfexs.png">
+<link rel="preload" as="image" href="./assets/st_d0-B7JFStpA.png">
+<link rel="preload" as="image" href="./assets/sw_grid_01-DphE8ASp.png">
+<link rel="preload" as="image" href="./assets/sw_grid_02-B1vstj3m.png">
+<link rel="preload" as="image" href="./assets/sw_grid_03-PlSMD7us.png">
+<link rel="preload" as="image" href="./assets/sw_grid_04-DGwNUCjl.png">
+<link rel="preload" as="image" href="./assets/sw_grid_05-BGm2UPWD.png">
+<link rel="preload" as="image" href="./assets/sw_grid_06-X4l_gJAD.png">
+<link rel="preload" as="image" href="./assets/sw_grid_07-Bg6xZFO1.png">
+<link rel="preload" as="image" href="./assets/sw_grid_08-D9uD1iyS.png">
+<link rel="preload" as="image" href="./assets/sw_grid_09-COjkXrK4.png">
+<link rel="preload" as="image" href="./assets/sw_grid_10-DVCRhuTi.png">
+<link rel="preload" as="image" href="./assets/sw_grid_11-P49gsC5i.png">
+<link rel="preload" as="image" href="./assets/sw_grid_12-D8zi8YC2.png">
+<link rel="preload" as="image" href="./assets/sweep_left-ClrY_-WL.gif">
+<link rel="preload" as="image" href="./assets/sweep_left_final-BrHFsc5w.png">
+<link rel="preload" as="image" href="./assets/sweep_right-C_YhJhiH.gif">
+<link rel="preload" as="image" href="./assets/cart_s3-CQXFPHW6.png">
+<link rel="preload" as="image" href="./assets/cart_s5-CzDksT1-.png">
+<link rel="preload" as="image" href="./assets/cart_s10-B1UqGlzS.png">
+<link rel="preload" as="image" href="./assets/mf_f1-Cb_h81TJ.png">
+<link rel="preload" as="image" href="./assets/mf_f2-CL72HOYn.png">
+<link rel="preload" as="image" href="./assets/mf_f3-C4zQOAOa.png">
+<link rel="preload" as="image" href="./assets/mf_f4-ZbhVsTAX.png">
+<link rel="preload" as="image" href="./assets/sn_splitA-DFJouPva.png">
+<link rel="preload" as="image" href="./assets/sn_splitB-CoQiHxeB.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_0-CP4RC_0S.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_1-XNhk4FPw.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_2-DEvrKc9v.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_3-BnAxtccA.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_4-BuGsTylO.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_5-BoqulTbO.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_6-CJIkPuDK.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_7-BLiOfbGH.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_raw_final-CoYaU-Ga.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_0-CC7qk6WZ.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_1-D8DjWI6M.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_2-BpQ5f1uI.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_3-sFp1WEfG.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_4-Be9dym4D.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_5-Bstv4KlG.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_6-fyImxh0D.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_7-CNqDRnnz.png">
+<link rel="preload" as="image" href="./assets/sc_sweep_z_final-cCEyAdXD.png">
+<link rel="preload" as="image" href="./assets/mv_park-DCxhb8yd.png">
+<link rel="preload" as="image" href="./assets/mv_left-Cd6k6lB4.png">
+<link rel="preload" as="image" href="./assets/mv_right-D9Wai19L.png">
+<link rel="preload" as="image" href="./assets/xp_data-DTd_7bar.png">
+<link rel="preload" as="image" href="./assets/xp_line-Bxek-Hyd.png">
+<link rel="preload" as="image" href="./assets/xp_tree-CYu3nKfr.png">
+<link rel="preload" as="image" href="./assets/td_data-BjIVZe-b.png">
+<link rel="preload" as="image" href="./assets/td_d2-DiUnLaNl.png">
+<link rel="preload" as="image" href="./assets/td_d3-C1u-xlpU.png">
+<link rel="preload" as="image" href="./assets/td_d10-C5KixU93.png">
+<link rel="preload" as="image" href="./assets/ml_uneq-BVGuUxXs.png">
+<link rel="preload" as="image" href="./assets/td_ucurve_empty-DfDm_5vW.png">
+<link rel="preload" as="image" href="./assets/td_ucurve_train-DtGNyB60.png">
+<link rel="preload" as="image" href="./assets/td_ucurve-CNCPmHZ1.png">
+<link rel="preload" as="image" href="./assets/td_ucurve_leaf_empty-WB-HEx_Y.png">
+<link rel="preload" as="image" href="./assets/td_ucurve_leaf_train-B9zhtzHu.png">
+<link rel="preload" as="image" href="./assets/td_ucurve_leaf-DVWWYeiQ.png">
+<link rel="preload" as="image" href="./assets/hv_d2-L87DPKKo.png">
+<link rel="preload" as="image" href="./assets/hv_d5-HY0dbIfj.png">
+<link rel="preload" as="image" href="./assets/hv_d12-D7r0g73P.png">
+<link rel="preload" as="image" href="./assets/bt_data-0FWmYo5-.png">
+<link rel="preload" as="image" href="./assets/bt_s1-C7xuZpng.png">
+<link rel="preload" as="image" href="./assets/bt_t1-B0iDqV1o.png">
+<link rel="preload" as="image" href="./assets/bt_s2-Bte1hv82.png">
+<link rel="preload" as="image" href="./assets/bt_t2-BvNEVY6D.png">
+<link rel="preload" as="image" href="./assets/bt_s3-DTCzU0zQ.png">
+<link rel="preload" as="image" href="./assets/bt_t3-BuyVdmKa.png">
+<link rel="preload" as="image" href="./assets/bs_1-CLKYfp29.png">
+<link rel="preload" as="image" href="./assets/bs_2-C-KXqKyb.png">
+<link rel="preload" as="image" href="./assets/bs_3-8BtvHH4o.png">
+<link rel="preload" as="image" href="./assets/bs_avg-C4lV2VVD.png">
+<link rel="preload" as="image" href="./assets/br_one-RrkV5Yrn.png">
+<link rel="preload" as="image" href="./assets/br_many-BvR82FwP.png">
+<link rel="preload" as="image" href="./assets/br_avg-CMewmD3o.png">
+<link rel="preload" as="image" href="./assets/rf_t1_a-TsAe5n_p.png">
+<link rel="preload" as="image" href="./assets/rf_t1_b-rdIxcpvK.png">
+<link rel="preload" as="image" href="./assets/rf_t2_a-Cyv2IrOs.png">
+<link rel="preload" as="image" href="./assets/rf_t2_b-Dsy0tcnv.png">
+<link rel="preload" as="image" href="./assets/rf_t3_a-BWBV7Z8-.png">
+<link rel="preload" as="image" href="./assets/rf_t3_b-B3WzWyxx.png">
+<link rel="preload" as="image" href="./assets/rc_t1_bare-n9g0EBgH.png">
+<link rel="preload" as="image" href="./assets/rc_t1-x81biPXv.png">
+<link rel="preload" as="image" href="./assets/rc_t2_bare-BlvNO1ON.png">
+<link rel="preload" as="image" href="./assets/rc_t2-yCaOpHXl.png">
+<link rel="preload" as="image" href="./assets/rc_t3_bare-CpuRUSaO.png">
+<link rel="preload" as="image" href="./assets/rc_t3-03-WGfQp.png">
+<link rel="preload" as="image" href="./assets/rc_avg-d_yshyu3.png">
+<link rel="preload" as="image" href="./assets/brf_curve_train-BD39LBv8.png">
+<link rel="preload" as="image" href="./assets/brf_curve-D6bpriVw.png">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="52.19.0">
+<meta name="description" content="&quot;INSEA\nLecture: decision trees and random forests\n&quot;">
+<meta property="og:title" content="Trees and random forests - Slidev">
+<meta property="og:description" content="&quot;INSEA\nLecture: decision trees and random forests\n&quot;">  <script type="module" crossorigin src="./assets/index-D5VIo7Hz.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/shiki-CxsMP6Tf.js">
+  <link rel="modulepreload" crossorigin href="./assets/useClicks-B4jzYZic.js">
+  <link rel="modulepreload" crossorigin href="./assets/_plugin-vue_export-helper-BDNMzG2s.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/vue-Bezx1iYr.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/utils-BqJD0B9Y.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/context-dmrfAup-.js">
+  <link rel="modulepreload" crossorigin href="./assets/useNav-CT6VWbht.js">
+  <link rel="modulepreload" crossorigin href="./assets/syncState-DKmQhyGy.js">
+  <link rel="stylesheet" crossorigin href="./assets/modules/shiki-BrmBd2_v.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-Bq_3pbDi.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>
