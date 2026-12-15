@@ -1,0 +1,1 @@
+var e=``+new URL(`sg_pull_5-BR31_W-x.png`,import.meta.url).href;export{e as t};

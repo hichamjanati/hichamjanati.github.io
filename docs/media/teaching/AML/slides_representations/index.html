@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Representations: from supervised to self-supervised learning - Slidev</title>
+<link rel="preload" as="image" href="./assets/sp_xy-op5wZnL9.png">
+<link rel="preload" as="image" href="./assets/sp_polar_empty-CWfisROS.png">
+<link rel="preload" as="image" href="./assets/sp_polar-DaMDAMy6.png">
+<link rel="preload" as="image" href="./assets/sp_polar_line-BpGERYxO.png">
+<link rel="preload" as="image" href="./assets/sp_few_xy-DcdjymZZ.png">
+<link rel="preload" as="image" href="./assets/sp_few_polar-KITYTE-p.png">
+<link rel="preload" as="image" href="./assets/in_photo-CONmpaxQ.png">
+<link rel="preload" as="image" href="./assets/kr_photo-DnCVpJa8.png">
+<link rel="preload" as="image" href="./assets/kr_dx-Cpoisnpp.png">
+<link rel="preload" as="image" href="./assets/dt_people-wkSAujIG.png">
+<link rel="preload" as="image" href="./assets/cv_zoom_first-DJyLGVrf.png">
+<link rel="preload" as="image" href="./assets/cv_zoom_first-DJyLGVrf.png">
+<link rel="preload" as="image" href="./assets/gr_corner-CEU4_q-B.png">
+<link rel="preload" as="image" href="./assets/gr_corner_dx-Csu9hBCQ.png">
+<link rel="preload" as="image" href="./assets/gr_corner_dxy-CzpFkKtH.png">
+<link rel="preload" as="image" href="./assets/gr_corner_grad-B7D5Fdry.png">
+<link rel="preload" as="image" href="./assets/sh_disc-DBLVZpdD.png">
+<link rel="preload" as="image" href="./assets/sh_disc_arrows-BWpicJ20.png">
+<link rel="preload" as="image" href="./assets/gr_link-D4mKR4Gv.png">
+<link rel="preload" as="image" href="./assets/gr_link_arrows-CLtI2rLv.png">
+<link rel="preload" as="image" href="./assets/sh_tri_cells-1Z8Hflwz.png">
+<link rel="preload" as="image" href="./assets/sh_zoom_0-COXhZrWt.png">
+<link rel="preload" as="image" href="./assets/sh_cell_0-B2kSaO6M.png">
+<link rel="preload" as="image" href="./assets/sh_zoom_1-Cfv7_nNs.png">
+<link rel="preload" as="image" href="./assets/sh_cell_1-GvhQkKzr.png">
+<link rel="preload" as="image" href="./assets/sh_zoom_2-CXo3M7fI.png">
+<link rel="preload" as="image" href="./assets/sh_cell_2-CGH00g-L.png">
+<link rel="preload" as="image" href="./assets/hs_0-tV166QVL.png">
+<link rel="preload" as="image" href="./assets/hs_1-C8GsCv2R.png">
+<link rel="preload" as="image" href="./assets/hs_2-pVBZCUae.png">
+<link rel="preload" as="image" href="./assets/hs_3-DxAg130b.png">
+<link rel="preload" as="image" href="./assets/dt_slide_first-BzZA61P8.png">
+<link rel="preload" as="image" href="./assets/dn_net-DV-YWApS.png">
+<link rel="preload" as="image" href="./assets/dn_flat-DPTTITww.png">
+<link rel="preload" as="image" href="./assets/cv_zoom_first-DJyLGVrf.png">
+<link rel="preload" as="image" href="./assets/ck_mean_first_first-DuqutZH5.png">
+<link rel="preload" as="image" href="./assets/kr_mean-BJEPnqao.png">
+<link rel="preload" as="image" href="./assets/kk_id-U-uCFF5o.png">
+<link rel="preload" as="image" href="./assets/kk_hy-CPRhl-Va.png">
+<link rel="preload" as="image" href="./assets/kr_hy-2NQ8BkUW.png">
+<link rel="preload" as="image" href="./assets/kk_mean6-BarIJ3AB.png">
+<link rel="preload" as="image" href="./assets/kr_mean6-BLP081Ga.png">
+<link rel="preload" as="image" href="./assets/cm_map-e3nPOMz5.png">
+<link rel="preload" as="image" href="./assets/ks_0-DlrInwQH.png">
+<link rel="preload" as="image" href="./assets/ar_cnn--VFicMWA.png">
+<link rel="preload" as="image" href="./assets/im_1-C093cMse.png">
+<link rel="preload" as="image" href="./assets/im_2-G7TUwP5k.png">
+<link rel="preload" as="image" href="./assets/im_3-CPnZJ4Xd.png">
+<link rel="preload" as="image" href="./assets/rs_filters-BaCu3st4.png">
+<link rel="preload" as="image" href="./assets/nn_general-9MDhspL_.png">
+<link rel="preload" as="image" href="./assets/nn_backbone_head-DkdKghZ2.png">
+<link rel="preload" as="image" href="./assets/nn_backbone_head-DkdKghZ2.png">
+<link rel="preload" as="image" href="./assets/nn_decapitate-DHRV1056.png">
+<link rel="preload" as="image" href="./assets/tr_objects-6wiDd1RW.png">
+<link rel="preload" as="image" href="./assets/tr_tsne_pix-CxS93aCT.png">
+<link rel="preload" as="image" href="./assets/tr_tsne_rn50-nfHzwqQs.png">
+<link rel="preload" as="image" href="./assets/uf_0-DQKccVeF.png">
+<link rel="preload" as="image" href="./assets/uf_1-B5Xm_Mvt.png">
+<link rel="preload" as="image" href="./assets/uf_2-CN4gKPQF.png">
+<link rel="preload" as="image" href="./assets/uf_3-MFANpPDb.png">
+<link rel="preload" as="image" href="./assets/tr_bars_1-Fv7kCll1.png">
+<link rel="preload" as="image" href="./assets/tr_bars_2-BrF03mvI.png">
+<link rel="preload" as="image" href="./assets/tr_bars_3-ezVyF4-H.png">
+<link rel="preload" as="image" href="./assets/sc_data-C-92PcyR.png">
+<link rel="preload" as="image" href="./assets/sm_mask_0-CttxSBxZ.png">
+<link rel="preload" as="image" href="./assets/sm_target_0-C5C5-JWA.png">
+<link rel="preload" as="image" href="./assets/pt_0-DqKN-LB4.png">
+<link rel="preload" as="image" href="./assets/pt_1-vxYBZaNY.png">
+<link rel="preload" as="image" href="./assets/pt_2-hjVYQUxw.png">
+<link rel="preload" as="image" href="./assets/sm_in_0-CXjuJO5J.png">
+<link rel="preload" as="image" href="./assets/sm_grid_0-DP7VkhSt.png">
+<link rel="preload" as="image" href="./assets/sm_out_0-v01bl333.png">
+<link rel="preload" as="image" href="./assets/sm_mask_1-B4JhcVE0.png">
+<link rel="preload" as="image" href="./assets/sm_mask_2-zalWNB2K.png">
+<link rel="preload" as="image" href="./assets/sm_out_1-CLvu1AoD.png">
+<link rel="preload" as="image" href="./assets/sm_out_2-ByPccNnx.png">
+<link rel="preload" as="image" href="./assets/sm_in_1-QAsjymj9.png">
+<link rel="preload" as="image" href="./assets/sm_in_2-D26bXbVS.png">
+<link rel="preload" as="image" href="./assets/sv_photo-LlJic4B-.png">
+<link rel="preload" as="image" href="./assets/sv_t_crop-CKSY3NX-.png">
+<link rel="preload" as="image" href="./assets/sv_t_flip-Cn_aa7tU.png">
+<link rel="preload" as="image" href="./assets/sv_t_color-_cz7HQ6S.png">
+<link rel="preload" as="image" href="./assets/sv_t_gray-DsgciUg9.png">
+<link rel="preload" as="image" href="./assets/sv_t_blur-CZWdFPuU.png">
+<link rel="preload" as="image" href="./assets/sv_views-CGSM9kzp.png">
+<link rel="preload" as="image" href="./assets/sg_pull_1-CVXjibqt.png">
+<link rel="preload" as="image" href="./assets/sg_pull_2-RS5bqHiP.png">
+<link rel="preload" as="image" href="./assets/sg_pull_3-C7OoRg5Q.png">
+<link rel="preload" as="image" href="./assets/sg_pull_4-cBtqV0qf.png">
+<link rel="preload" as="image" href="./assets/sg_pull_5-BR31_W-x.png">
+<link rel="preload" as="image" href="./assets/cl_nce_first-AH0hvb6P.png">
+<link rel="preload" as="image" href="./assets/sg_push_6-J5wrSgs7.png">
+<link rel="preload" as="image" href="./assets/sg_push_7-BBE6I_I7.png">
+<link rel="preload" as="image" href="./assets/cl_nce_first-AH0hvb6P.png">
+<link rel="preload" as="image" href="./assets/sv_pair-Cwn462zA.png">
+<link rel="preload" as="image" href="./assets/sg_frozen-BasaEsts.png">
+<link rel="preload" as="image" href="./assets/sg_rand_alone-t22vPiWK.png">
+<link rel="preload" as="image" href="./assets/sg_frozen_rand-BgC_Ovtt.png">
+<link rel="preload" as="image" href="./assets/st_1-DL_PGVH_.png">
+<link rel="preload" as="image" href="./assets/st_2-DKeHbFin.png">
+<link rel="preload" as="image" href="./assets/st_3-B3LBxSqF.png">
+<link rel="preload" as="image" href="./assets/st_4-C280uAnf.png">
+<link rel="preload" as="image" href="./assets/st_5-B2at4hxR.png">
+<link rel="preload" as="image" href="./assets/st_6-CGfd5S71.png">
+<link rel="preload" as="image" href="./assets/st_7-BYWVfyGb.png">
+<link rel="preload" as="image" href="./assets/st_8-BsKnjRPS.png">
+<link rel="preload" as="image" href="./assets/sd_global-CMuLUi9p.png">
+<link rel="preload" as="image" href="./assets/sd_local-m6PQ6BUx.png">
+<link rel="preload" as="image" href="./assets/sa_in_0-1-XJYE1L.png">
+<link rel="preload" as="image" href="./assets/sa_attn_0-BRJxGYju.png">
+<link rel="preload" as="image" href="./assets/sa_in_1-WCq-AUFi.png">
+<link rel="preload" as="image" href="./assets/sa_attn_1-DycqmOVR.png">
+<link rel="preload" as="image" href="./assets/sa_in_2-BUs5UF5m.png">
+<link rel="preload" as="image" href="./assets/sa_attn_2-BMDAxBj1.png">
+<link rel="preload" as="image" href="./assets/ss_curve_1-DxCNQD7H.png">
+<link rel="preload" as="image" href="./assets/ss_curve_2-DVo2hZdQ.png">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="52.19.0">
+<meta name="description" content="&quot;INSEA · Advanced Machine Learning (AML)\nRepresentation learning: what today&#039;s models learned, and from what\n&quot;">
+<meta property="og:title" content="Representations: from supervised to self-supervised learning - Slidev">
+<meta property="og:description" content="&quot;INSEA · Advanced Machine Learning (AML)\nRepresentation learning: what today&#039;s models learned, and from what\n&quot;">  <script type="module" crossorigin src="./assets/index-CIMsRMkx.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/shiki-CxsMP6Tf.js">
+  <link rel="modulepreload" crossorigin href="./assets/dist-C3A30E82.js">
+  <link rel="modulepreload" crossorigin href="./assets/_plugin-vue_export-helper-BDNMzG2s.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/vue-Bezx1iYr.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/useClicks-lT1-3DFf.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/utils--rtbR652.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/context-dmrfAup-.js">
+  <link rel="modulepreload" crossorigin href="./assets/useNav-CjfbTolx.js">
+  <link rel="modulepreload" crossorigin href="./assets/syncState-DKmQhyGy.js">
+  <link rel="stylesheet" crossorigin href="./assets/modules/shiki-BrmBd2_v.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-DUt_tgIA.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>
