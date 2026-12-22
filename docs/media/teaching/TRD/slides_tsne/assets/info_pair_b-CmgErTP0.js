@@ -1,0 +1,1 @@
+var e=``+new URL(`info_pair_a-g81VMNm4.png`,import.meta.url).href,t=``+new URL(`info_pair_b-eK-f4wKf.png`,import.meta.url).href;export{e as n,t};

@@ -1,0 +1,1 @@
+var e=``+new URL(`tsne_tails_static-DxLevBM5.png`,import.meta.url).href;export{e as t};

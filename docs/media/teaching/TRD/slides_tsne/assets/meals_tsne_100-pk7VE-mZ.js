@@ -1,0 +1,1 @@
+var e=``+new URL(`meals_pca_gray-BUsrc53O.png`,import.meta.url).href,t=``+new URL(`meals_pca-ZYvQ5QVq.png`,import.meta.url).href,n=``+new URL(`meals_tsne_100_gray-kUm_31Z8.png`,import.meta.url).href,r=``+new URL(`meals_tsne_100-Dzta02VC.png`,import.meta.url).href;export{e as i,n,t as r,r as t};

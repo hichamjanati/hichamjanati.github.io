@@ -1,0 +1,1 @@
+var e=``+new URL(`sne_curse-F8rZfPVN.png`,import.meta.url).href;export{e as t};

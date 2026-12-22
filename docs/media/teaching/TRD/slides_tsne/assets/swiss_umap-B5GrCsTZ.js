@@ -1,0 +1,1 @@
+var e=``+new URL(`swiss_isomap-DrBm34tW.png`,import.meta.url).href,t=``+new URL(`swiss_pca-RGu9Y9dQ.png`,import.meta.url).href,n=``+new URL(`swiss_tsne-Dv6zWFkk.png`,import.meta.url).href,r=``+new URL(`swiss_umap-0MFIB50d.png`,import.meta.url).href;export{e as i,n,t as r,r as t};

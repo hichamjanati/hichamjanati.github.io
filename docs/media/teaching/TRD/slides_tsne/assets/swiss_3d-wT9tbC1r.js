@@ -1,0 +1,1 @@
+var e=``+new URL(`swiss_3d-DnQEifY3.png`,import.meta.url).href;export{e as t};

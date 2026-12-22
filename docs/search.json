@@ -403,14 +403,14 @@
     "href": "teaching_trd.html",
     "title": "Dimensionality reduction techniques",
     "section": "",
-    "text": "Week 1Algèbre linéaire revisitéeSlides: pdf · htmlPython notebook: Intro to scientific computing · view · downloadQuiz · 32 questions\nWeek 2-3Curse of dimensionalitySlides: pdf · htmlAnalyse en composantes principales (PCA)Slides: pdf · htmlExercise sheet: TD 1Python notebook: PCA on single-cell data · view · downloadQuiz · 19 questions\nWeek 4Multidimensional scaling and IsomapSlides: pdf · htmlQuiz · 15 questions\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week 1Algèbre linéaire revisitéeSlides: pdf · htmlPython notebook: Intro to scientific computing · view · downloadQuiz · 32 questions\nWeek 2-3Curse of dimensionalitySlides: pdf · htmlAnalyse en composantes principales (PCA)Slides: pdf · htmlExercise sheet: TD 1Python notebook: PCA on single-cell data · view · downloadQuiz · 19 questions\nWeek 4Multidimensional scaling and IsomapSlides: pdf · htmlQuiz · 15 questions\nWeek 5Information theory, t-SNE and UMAPSlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "teaching_trd.html#lectures",
     "href": "teaching_trd.html#lectures",
     "title": "Dimensionality reduction techniques",
     "section": "",
-    "text": "Week 1Algèbre linéaire revisitéeSlides: pdf · htmlPython notebook: Intro to scientific computing · view · downloadQuiz · 32 questions\nWeek 2-3Curse of dimensionalitySlides: pdf · htmlAnalyse en composantes principales (PCA)Slides: pdf · htmlExercise sheet: TD 1Python notebook: PCA on single-cell data · view · downloadQuiz · 19 questions\nWeek 4Multidimensional scaling and IsomapSlides: pdf · htmlQuiz · 15 questions\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week 1Algèbre linéaire revisitéeSlides: pdf · htmlPython notebook: Intro to scientific computing · view · downloadQuiz · 32 questions\nWeek 2-3Curse of dimensionalitySlides: pdf · htmlAnalyse en composantes principales (PCA)Slides: pdf · htmlExercise sheet: TD 1Python notebook: PCA on single-cell data · view · downloadQuiz · 19 questions\nWeek 4Multidimensional scaling and IsomapSlides: pdf · htmlQuiz · 15 questions\nWeek 5Information theory, t-SNE and UMAPSlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "data/SB/hierarchical_model.html",
@@ -431,14 +431,14 @@
     "href": "teaching_ats.html",
     "title": "Advanced Time Series",
     "section": "",
-    "text": "Week 1Predicting with uncertaintySlides: pdf · html\nWeek 2Introduction and linear models recapSlides: pdf · htmlStationarity, trends and unit rootsSlides: pdf · htmlQuiz · 19 questions\nWeek 3Seasonality and SARIMA modelsSlides: pdf · html\nWeek 4VAR models and Granger causalitySlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week 1Predicting with uncertaintySlides: pdf · html\nWeek 2Introduction and linear models recapSlides: pdf · htmlStationarity, trends and unit rootsSlides: pdf · htmlQuiz · 19 questions\nWeek 3Seasonality and SARIMA modelsSlides: pdf · html\nWeek 4VAR models and Granger causalitySlides: pdf · htmlQuiz · 15 questions\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "teaching_ats.html#lectures",
     "href": "teaching_ats.html#lectures",
     "title": "Advanced Time Series",
     "section": "",
-    "text": "Week 1Predicting with uncertaintySlides: pdf · html\nWeek 2Introduction and linear models recapSlides: pdf · htmlStationarity, trends and unit rootsSlides: pdf · htmlQuiz · 19 questions\nWeek 3Seasonality and SARIMA modelsSlides: pdf · html\nWeek 4VAR models and Granger causalitySlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week 1Predicting with uncertaintySlides: pdf · html\nWeek 2Introduction and linear models recapSlides: pdf · htmlStationarity, trends and unit rootsSlides: pdf · htmlQuiz · 19 questions\nWeek 3Seasonality and SARIMA modelsSlides: pdf · html\nWeek 4VAR models and Granger causalitySlides: pdf · htmlQuiz · 15 questions\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "contact.html",

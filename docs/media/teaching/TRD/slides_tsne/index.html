@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Théorie de l&#x27;information, t-SNE &amp; UMAP - Slidev</title>
+<link rel="preload" as="image" href="./assets/info_4states_1-DY6L004A.png">
+<link rel="preload" as="image" href="./assets/info_4states_2-DYcYTPiu.png">
+<link rel="preload" as="image" href="./assets/info_4states_3-CRJg0Cdc.png">
+<link rel="preload" as="image" href="./assets/info_binary_entropy-BYmlbkEZ.png">
+<link rel="preload" as="image" href="./assets/info_pair_a-g81VMNm4.png">
+<link rel="preload" as="image" href="./assets/info_pair_b-eK-f4wKf.png">
+<link rel="preload" as="image" href="./assets/info_ent_vs_var_3x-B0UvnlMr.png">
+<link rel="preload" as="image" href="./assets/info_ent_vs_var_3y-D_tWbHfL.png">
+<link rel="preload" as="image" href="./assets/info_perp_64_1-7UxeM49l.png">
+<link rel="preload" as="image" href="./assets/info_perp_64_2-DL6FZqRz.png">
+<link rel="preload" as="image" href="./assets/info_perp_64_3-6LxROJ23.png">
+<link rel="preload" as="image" href="./assets/info_perp_64_4-CmQ2F0pf.png">
+<link rel="preload" as="image" href="./assets/info_foodtruck_q-DDMfEBtt.png">
+<link rel="preload" as="image" href="./assets/info_foodtruck_pq-wca7Kwb2.png">
+<link rel="preload" as="image" href="./assets/sne_curse-F8rZfPVN.png">
+<link rel="preload" as="image" href="./assets/sne_local_goal-DPMA5vcD.png">
+<link rel="preload" as="image" href="./assets/sne_decay_1-Bzw4f7wu.png">
+<link rel="preload" as="image" href="./assets/sne_decay_2-DwTeLkoC.png">
+<link rel="preload" as="image" href="./assets/sne_raw_w-ie9-mtpO.png">
+<link rel="preload" as="image" href="./assets/sne_prob_p-qR0fpV4V.png">
+<link rel="preload" as="image" href="./assets/sne_fixed_sigma-1SDpjkhd.png">
+<link rel="preload" as="image" href="./assets/sne_kl_hist_1-D-7hNiTq.png">
+<link rel="preload" as="image" href="./assets/sne_kl_hist_2-xSIc_A3g.png">
+<link rel="preload" as="image" href="./assets/sne_3densities_perp-BdpEHN6f.png">
+<link rel="preload" as="image" href="./assets/crowd_2d_hex-mlNzMShE.png">
+<link rel="preload" as="image" href="./assets/crowd_digits_sne-kZDtOTZx.png">
+<link rel="preload" as="image" href="./assets/tsne_tails_static-DxLevBM5.png">
+<link rel="preload" as="image" href="./assets/meals_pca_gray-BUsrc53O.png">
+<link rel="preload" as="image" href="./assets/meals_pca-ZYvQ5QVq.png">
+<link rel="preload" as="image" href="./assets/meals_tsne_100_gray-kUm_31Z8.png">
+<link rel="preload" as="image" href="./assets/meals_tsne_100-Dzta02VC.png">
+<link rel="preload" as="image" href="./assets/tsne_rings_orig-4I_NIvAM.png">
+<link rel="preload" as="image" href="./assets/tsne_rings_emb-D_1xA3YZ.png">
+<link rel="preload" as="image" href="./assets/swiss_3d-DnQEifY3.png">
+<link rel="preload" as="image" href="./assets/swiss_tsne_perps-D2sOTxCi.png">
+<link rel="preload" as="image" href="./assets/swiss_pca-RGu9Y9dQ.png">
+<link rel="preload" as="image" href="./assets/swiss_isomap-DrBm34tW.png">
+<link rel="preload" as="image" href="./assets/swiss_tsne-Dv6zWFkk.png">
+<link rel="preload" as="image" href="./assets/swiss_umap-0MFIB50d.png">
+<link rel="preload" as="image" href="./assets/pancreas_pca-DKI6aveT.png">
+<link rel="preload" as="image" href="./assets/pancreas_tsne_30-CaSPxVhL.png">
+<link rel="preload" as="image" href="./assets/pancreas_umap-CRJT3XoL.png">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="52.19.0">
+<meta name="description" content="&quot;INSEA · Techniques de réduction de dimension (DR)\nActe 1 : éléments de théorie de l&#039;information (surprise, incertitude, entropie, entropie vs variance,\nperplexité, divergence KL).\nActe 2 : des distances aux voisinages probabilistes (SNE), problème de foule et t-SNE, bilan et UMAP.\n&quot;">
+<meta property="og:title" content="Théorie de l'information, t-SNE & UMAP - Slidev">
+<meta property="og:description" content="&quot;INSEA · Techniques de réduction de dimension (DR)\nActe 1 : éléments de théorie de l&#039;information (surprise, incertitude, entropie, entropie vs variance,\nperplexité, divergence KL).\nActe 2 : des distances aux voisinages probabilistes (SNE), problème de foule et t-SNE, bilan et UMAP.\n&quot;">  <script type="module" crossorigin src="./assets/index-BApmnogJ.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/shiki-DqoSft9_.js">
+  <link rel="modulepreload" crossorigin href="./assets/dist-C3A30E82.js">
+  <link rel="modulepreload" crossorigin href="./assets/_plugin-vue_export-helper-BDNMzG2s.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/vue-BLLRwIG7.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/useClicks-CRquwRMJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/utils--rtbR652.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/context-BGzdZWeJ.js">
+  <link rel="modulepreload" crossorigin href="./assets/useNav-BKCwBmmy.js">
+  <link rel="modulepreload" crossorigin href="./assets/syncState-De7uEXLm.js">
+  <link rel="stylesheet" crossorigin href="./assets/modules/shiki-BrmBd2_v.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-x4ozlXyb.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>

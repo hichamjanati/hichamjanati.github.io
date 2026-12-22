@@ -1,0 +1,1 @@
+var e=``+new URL(`sne_local_goal-DPMA5vcD.png`,import.meta.url).href;export{e as t};
