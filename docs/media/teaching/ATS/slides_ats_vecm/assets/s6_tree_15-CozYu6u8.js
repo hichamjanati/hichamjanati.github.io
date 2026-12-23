@@ -1,0 +1,1 @@
+var e=``+new URL(`s6_tree_15-Do7Vxe_h.png`,import.meta.url).href;export{e as t};

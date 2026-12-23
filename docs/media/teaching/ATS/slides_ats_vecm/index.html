@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cointégration et modèles à correction d&#x27;erreur (VECM) - Slidev</title>
+<link rel="preload" as="image" href="./assets/m0_levels_2-0qIOn-_v.png">
+<link rel="preload" as="image" href="./assets/m0_levels_3-CPsPm3PQ.png">
+<link rel="preload" as="image" href="./assets/m0_diffs_1-B8l5dQgn.png">
+<link rel="preload" as="image" href="./assets/m0_diffs_2-BJpzGeyp.png">
+<link rel="preload" as="image" href="./assets/m0_fc_1-fXvYOjcn.png">
+<link rel="preload" as="image" href="./assets/m0_fc_2-BFtNOOxb.png">
+<link rel="preload" as="image" href="./assets/m0_fc_3-DurYZU4B.png">
+<link rel="preload" as="image" href="./assets/m0_spread_obs-DliMYfar.png">
+<link rel="preload" as="image" href="./assets/s3_pair_indep-BbGXxPLO.png">
+<link rel="preload" as="image" href="./assets/s3_pair_corr-C8F3SeJ4.png">
+<link rel="preload" as="image" href="./assets/s3_pair_coint-Ce6QCKFR.png">
+<link rel="preload" as="image" href="./assets/s3_eg_trap-pVn0twNq.png">
+<link rel="preload" as="image" href="./assets/s4_ecm_c1_p1_first-CRACz_fY.png">
+<link rel="preload" as="image" href="./assets/s4_ecm_c2_p1_first-CQcKmrb_.png">
+<link rel="preload" as="image" href="./assets/s3_k3_rank0-D1H9HRui.png">
+<link rel="preload" as="image" href="./assets/s3_k3_rank1-BStowle4.png">
+<link rel="preload" as="image" href="./assets/s3_k3_rank2-BtCDERGI.png">
+<link rel="preload" as="image" href="./assets/s4_leader_follower-DMOHBcms.png">
+<link rel="preload" as="image" href="./assets/s6_ex_raw-DL1OoZHe.png">
+<link rel="preload" as="image" href="./assets/s6_hyp_additive-tR_aL11q.png">
+<link rel="preload" as="image" href="./assets/s6_ex_log-Co55tIBZ.png">
+<link rel="preload" as="image" href="./assets/s6_seas_hyp-wv6IFCAh.png">
+<link rel="preload" as="image" href="./assets/s6_seas_ex-DvqNi_qE.png">
+<link rel="preload" as="image" href="./assets/s6_tree_1-C9MSA5GT.png">
+<link rel="preload" as="image" href="./assets/s6_tree_2-saHX9VHO.png">
+<link rel="preload" as="image" href="./assets/s6_sit_A-ofVkWMj7.png">
+<link rel="preload" as="image" href="./assets/s6_sit_B-C_RqRUIQ.png">
+<link rel="preload" as="image" href="./assets/s6_ex_des-eunDscUz.png">
+<link rel="preload" as="image" href="./assets/s6_tree_3-CrByg-Ab.png">
+<link rel="preload" as="image" href="./assets/s6_tree_4-D3S_TcjS.png">
+<link rel="preload" as="image" href="./assets/s6_tree_5-7mKgDBaJ.png">
+<link rel="preload" as="image" href="./assets/s6_tree_6-CzlxhG5Z.png">
+<link rel="preload" as="image" href="./assets/s6_tree_7-BUxr6Pis.png">
+<link rel="preload" as="image" href="./assets/s6_tree_8-CuOOipYJ.png">
+<link rel="preload" as="image" href="./assets/s6_tree_9-bGgIILy6.png">
+<link rel="preload" as="image" href="./assets/s6_tree_10-dLLvlZeS.png">
+<link rel="preload" as="image" href="./assets/s6_tree_11-Bbh0HmXU.png">
+<link rel="preload" as="image" href="./assets/s6_tree_12-w0DMx2oT.png">
+<link rel="preload" as="image" href="./assets/s6_tree_13-BcLhz_Kq.png">
+<link rel="preload" as="image" href="./assets/s6_tree_14-Cvv_1nj-.png">
+<link rel="preload" as="image" href="./assets/s6_tree_15-Do7Vxe_h.png">
+<link rel="preload" as="image" href="./assets/s6_ccf_p1-DtBUbj5s.png">
+<link rel="preload" as="image" href="./assets/s6_ccf_p2-pmGvZI-s.png">
+<link rel="preload" as="image" href="./assets/s6_tree_16-DqLxB31S.png">
+<link rel="preload" as="image" href="./assets/s6_tree_17-CU_Hg0Tl.png">
+<link rel="preload" as="image" href="./assets/s6_tree_18-BI98Z-7y.png">
+<link rel="preload" as="image" href="./assets/s6_mix_1-DT3wkl82.png">
+<link rel="preload" as="image" href="./assets/s6_mix_2-BE1Mp2At.png">
+<link rel="preload" as="image" href="./assets/s5_ex1a_oil-Btdso-Ey.png">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="52.19.0">
+<meta name="description" content="&quot;INSEA · Advanced Time Series (ATS)\nSéries I(1) reliées par un équilibre de long terme : prix de l&#039;électricité en France et en Allemagne, cointégration (Engle-Granger et Johansen), modèles à correction d&#039;erreur (VECM) et exercices corrigés (énergie et e-commerce).\n&quot;">
+<meta property="og:title" content="Cointégration et modèles à correction d'erreur (VECM) - Slidev">
+<meta property="og:description" content="&quot;INSEA · Advanced Time Series (ATS)\nSéries I(1) reliées par un équilibre de long terme : prix de l&#039;électricité en France et en Allemagne, cointégration (Engle-Granger et Johansen), modèles à correction d&#039;erreur (VECM) et exercices corrigés (énergie et e-commerce).\n&quot;">  <script type="module" crossorigin src="./assets/index-DqteOfm9.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/shiki-C6AqMZgY.js">
+  <link rel="modulepreload" crossorigin href="./assets/utils-QKqV1Vbb.js">
+  <link rel="modulepreload" crossorigin href="./assets/_plugin-vue_export-helper-BDNMzG2s.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/vue-DQXXFpqe.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/context-06NsHIYK.js">
+  <link rel="modulepreload" crossorigin href="./assets/useNav-B5GZbTtz.js">
+  <link rel="modulepreload" crossorigin href="./assets/syncState-CI-NqtA5.js">
+  <link rel="stylesheet" crossorigin href="./assets/modules/shiki-BrmBd2_v.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-33zccHuz.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>

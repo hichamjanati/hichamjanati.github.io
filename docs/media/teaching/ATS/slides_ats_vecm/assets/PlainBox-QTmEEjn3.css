@@ -1,0 +1,1 @@
+.plain-box{background:var(--neversink-admon-bg-color);color:var(--neversink-admon-text-color);border:1px solid var(--neversink-admon-border-color);border-left-width:4px;border-radius:8px;flex-direction:column;justify-content:center;margin:.4rem 0;padding:.5rem .9rem;display:flex}.plain-box p:first-child{margin-top:0}.plain-box p:last-child{margin-bottom:0}
