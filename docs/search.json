@@ -529,14 +529,14 @@
     "href": "teaching_aml.html",
     "title": "Learning with large data",
     "section": "",
-    "text": "Week 1Decision trees and random forestsSlides: pdf · htmlGBDTs: Gradient-boosted decision treesSlides: pdf · html\nWeek 2Uncertainty in ML: Bayesian modeling and conformalized quantile predictionSlides: pdf · html\nWeek 3Representations: from supervised to self-supervised learningSlides: pdf · html\nWeek 4Contextualized representations: self-attention and transformersSlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week 1Decision trees and random forestsSlides: pdf · htmlGBDTs: Gradient-boosted decision treesSlides: pdf · html\nWeek 2Uncertainty in ML: Bayesian modeling and conformalized quantile predictionSlides: pdf · html\nWeek 3Representations: from supervised to self-supervised learningSlides: pdf · html\nWeek 4Contextualized representations through self-attentionSlides: pdf · html\nWeek 5Language modeling with deep transformersSlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "teaching_aml.html#lectures",
     "href": "teaching_aml.html#lectures",
     "title": "Learning with large data",
     "section": "",
-    "text": "Week 1Decision trees and random forestsSlides: pdf · htmlGBDTs: Gradient-boosted decision treesSlides: pdf · html\nWeek 2Uncertainty in ML: Bayesian modeling and conformalized quantile predictionSlides: pdf · html\nWeek 3Representations: from supervised to self-supervised learningSlides: pdf · html\nWeek 4Contextualized representations: self-attention and transformersSlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
+    "text": "Week 1Decision trees and random forestsSlides: pdf · htmlGBDTs: Gradient-boosted decision treesSlides: pdf · html\nWeek 2Uncertainty in ML: Bayesian modeling and conformalized quantile predictionSlides: pdf · html\nWeek 3Representations: from supervised to self-supervised learningSlides: pdf · html\nWeek 4Contextualized representations through self-attentionSlides: pdf · html\nWeek 5Language modeling with deep transformersSlides: pdf · html\n\n\n\nIf you’re taking this course right now and you’d like to send a message anonymously you can do so here: google form."
   },
   {
     "objectID": "teaching_smv.html",
