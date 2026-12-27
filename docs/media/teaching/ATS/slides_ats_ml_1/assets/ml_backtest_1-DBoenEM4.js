@@ -1,0 +1,1 @@
+var e=``+new URL(`ml_backtest_1-BRrql-fx.png`,import.meta.url).href;export{e as t};

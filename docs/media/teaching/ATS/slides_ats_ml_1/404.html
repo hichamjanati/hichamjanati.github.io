@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML forecasting (I): feature engineering and model selection - Slidev</title>
+<link rel="preload" as="image" href="./assets/ml_ar_1-V3MHDv-8.png">
+<link rel="preload" as="image" href="./assets/ml_ar_2-BTzYERFW.png">
+<link rel="preload" as="image" href="./assets/ml_onestep-oaRcFeTc.png">
+<link rel="preload" as="image" href="./assets/ml_split_1-2xS-G7v9.png">
+<link rel="preload" as="image" href="./assets/ml_split_2-B7pPxE5C.png">
+<link rel="preload" as="image" href="./assets/ml_split_3-BUYWZDj7.png">
+<link rel="preload" as="image" href="./assets/ml_backtest_1-BRrql-fx.png">
+<link rel="preload" as="image" href="./assets/ml_backtest_2-JpFKHXaX.png">
+<link rel="preload" as="image" href="./assets/ml_refit_load-BgrFn0zH.png">
+<link rel="preload" as="image" href="./assets/ml_refit_price-DAUuXpxn.png">
+<link rel="preload" as="image" href="./assets/ml_bars_2-CfG670OY.png">
+<link rel="preload" as="image" href="./assets/ml_bars_3-HRkRKbFa.png">
+<link rel="preload" as="image" href="./assets/ml_bars_4-2T-tmzns.png">
+<link rel="preload" as="image" href="./assets/ml_loss_fn-DAOZLD49.png">
+<link rel="preload" as="image" href="./assets/ml_skew-CkXsE-M0.png">
+<link rel="preload" as="image" href="./assets/ml_duel_1-CAfYSC9O.png">
+<link rel="preload" as="image" href="./assets/ml_duel_2-B3FSVDF3.png">
+<link rel="preload" as="image" href="./assets/ml_duel_pct_1-COxlSnjK.png">
+<link rel="preload" as="image" href="./assets/ml_duel_pct_2-CY8Uwv2w.png">
+<link rel="preload" as="image" href="./assets/ml_rel_country-BM9rY79s.png">
+<link rel="preload" as="image" href="./assets/ml_mape_1-D_n6l9jq.png">
+<link rel="preload" as="image" href="./assets/ml_mape_2-DjY3EqVY.png">
+<link rel="preload" as="image" href="./assets/ml_mape_bias-Bh30gjEC.png">
+<link rel="preload" as="image" href="./assets/ml_dm-DrMtIeiB.png">
+<link rel="preload" as="image" href="./assets/ml_dm_cov_1-DRIruvoZ.png">
+<link rel="preload" as="image" href="./assets/ml_dm_cov_2-CPkeGCuL.png">
+<link rel="preload" as="image" href="./assets/ml_dm_ar-BaPxRdgO.png">
+<link rel="preload" as="image" href="./assets/ml_dm_sn-BaN1ePUs.png">
+<link rel="preload" as="image" href="./assets/ml_item-DEADZGKJ.png">
+<link rel="preload" as="image" href="./assets/ml_ucurve_1-NoBrzthU.png">
+<link rel="preload" as="image" href="./assets/ml_ucurve_2-CW4DICh9.png">
+<link rel="preload" as="image" href="./assets/ml_roll_1-D4etdFFq.png">
+<link rel="preload" as="image" href="./assets/ml_roll_2-BGv_9rZj.png">
+<link rel="preload" as="image" href="./assets/ml_roll_3-KH7TK6_F.png">
+<link rel="preload" as="image" href="./assets/ml_coef_1-BJBy0cpz.png">
+<link rel="preload" as="image" href="./assets/ml_coef_2-BVUJbzoR.png">
+<link rel="preload" as="image" href="./assets/ml_same_dow-DX8qtlU6.png">
+<link rel="preload" as="image" href="./assets/ml_std-CzbtHzYf.png">
+<link rel="preload" as="image" href="./assets/ml_exo_1-B0rg5jwI.png">
+<link rel="preload" as="image" href="./assets/ml_exo_2-CxA9MCK9.png">
+<link rel="preload" as="image" href="./assets/ml_holiday-B_AfHv9D.png">
+<link rel="preload" as="image" href="./assets/ml_holiday_lin_1-DSINrMxH.png">
+<link rel="preload" as="image" href="./assets/ml_holiday_lin_2-BrSvia7_.png">
+<link rel="preload" as="image" href="./assets/ml_year-dvvegrk9.png">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/slidevjs/slidev/assets/favicon.png">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta property="slidev:version" content="52.19.0">
+<meta name="description" content="&quot;INSEA · Advanced Time Series (ATS)\nDe l&#039;autorégression à l&#039;apprentissage supervisé, découpage temporel et backtest, baselines et métriques (MAPE, MAE relative, MASE), construction des variables : moyennes mobiles, jours fériés, saisonnalité, autre série. Horizon h = 1 partout. Suite : ats-ml-2.\n&quot;">
+<meta property="og:title" content="ML forecasting (I): feature engineering and model selection - Slidev">
+<meta property="og:description" content="&quot;INSEA · Advanced Time Series (ATS)\nDe l&#039;autorégression à l&#039;apprentissage supervisé, découpage temporel et backtest, baselines et métriques (MAPE, MAE relative, MASE), construction des variables : moyennes mobiles, jours fériés, saisonnalité, autre série. Horizon h = 1 partout. Suite : ats-ml-2.\n&quot;">  <script type="module" crossorigin src="./assets/index-pu5jxEjA.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-hePW80VL.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/shiki-CJgwYaAR.js">
+  <link rel="modulepreload" crossorigin href="./assets/dist-C3A30E82.js">
+  <link rel="modulepreload" crossorigin href="./assets/_plugin-vue_export-helper-BDNMzG2s.js">
+  <link rel="modulepreload" crossorigin href="./assets/modules/vue-BFJbgn3c.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/useClicks-Cut4MSpl.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/utils--rtbR652.js">
+  <link rel="modulepreload" crossorigin href="./assets/slidev/context-xPlh1OAW.js">
+  <link rel="modulepreload" crossorigin href="./assets/useNav-DFACLorr.js">
+  <link rel="modulepreload" crossorigin href="./assets/syncState--amtAFNX.js">
+  <link rel="stylesheet" crossorigin href="./assets/modules/shiki-BrmBd2_v.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BoKW9ZH3.css">
+</head>
+<body>
+  <div id="app"></div>
+  <div id="mermaid-rendering-container"></div>
+  
+</body>
+</html>
