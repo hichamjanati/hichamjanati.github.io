@@ -45,6 +45,9 @@ title: "Dimensionality reduction techniques"
 
 
 
-### Live feedback
+### Course feedback
+If you took this course, please give your feedback to help improve it: [google form](https://forms.gle/Jy1QxHwfm8xMcq4E9).
+
+### Anonymous message
 If you're taking this course right now and you'd like to send a message anonymously you can do so here: [google form](https://forms.gle/TUwNYyRLudW4TT7XA). 
 
